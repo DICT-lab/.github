@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="220" viewBox="0 0 380 220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0c1024"/><stop offset="100%" stop-color="#090b18"/></linearGradient>
+    <radialGradient id="gl"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="380" height="220" rx="20" fill="url(#bg)"/>
+  <circle cx="320" cy="50" r="120" fill="url(#gl)"><animate attributeName="r" values="110;140;110" dur="6s" repeatCount="indefinite"/></circle>
+  <rect x="1" y="1" width="378" height="218" rx="20" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-opacity=".8"/>
+  <rect x="0" y="0" width="380" height="4" rx="2" fill="url(#g)"/>
+  <g transform="translate(300,62)" stroke="url(#g)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-22" width="44" height="44" rx="8"/><rect x="-10" y="-10" width="20" height="20" rx="4"/>
+    <path d="M-22 -8H-32M-22 8H-32M22 -8H32M22 8H32M-8 -22V-32M8 -22V-32M-8 22V32M8 22V32"/>
+    <circle r="3" fill="#22d3ee" stroke="none"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="28" y="150" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">AI 보안</text>
+  <text x="28" y="182" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">적대적 공격·방어 / LLM 보안 / AI 기반 위협 탐지</text>
+  <rect x="28" y="196" width="60" height="3" rx="1.5" fill="url(#g)"><animate attributeName="width" values="40;90;40" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
